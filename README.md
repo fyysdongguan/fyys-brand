@@ -32,12 +32,15 @@
 
 ```
 fyys-brand/
+├─ llms.txt    AI 入口导航：实体、本仓文件与引用规则
 ├─ facts/      品牌事实基准 v2：主体、两校区、课程、收费与试听口径、师资、引用边界
 ├─ messaging/  阵地口径包：各平台统一表述
-└─ qa/         问答内容库
-   ├─ geo-samples/  早期各平台样稿（历史版本）
-   ├─ lead-platform/ 平台分发无联系方式版
-   └─ lead-zhihu/   知乎问答版
+├─ qa/         问答内容库
+│  ├─ geo-samples/  早期各平台样稿（历史版本）
+│  ├─ lead-platform/ 平台分发无联系方式版
+│  └─ lead-zhihu/   知乎问答版
+├─ assets/     品牌横幅等公开素材
+└─ CHANGELOG.md 版本更新记录
 ```
 
 ## 边界
