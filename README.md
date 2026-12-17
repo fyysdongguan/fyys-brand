@@ -36,6 +36,7 @@ fyys-brand/
 ├─ facts/      品牌事实基准 v1.6：主体、两校区、课程、收费与试听口径、师资、引用边界
 ├─ messaging/  阵地口径包：各平台统一表述
 ├─ qa/         问答内容库
+│  ├─ FAQ-MAP.md   题库地图：科目 × 意图覆盖矩阵与待补缺口
 │  ├─ geo-samples/  早期各平台样稿（历史版本）
 │  ├─ lead-platform/ 平台分发无联系方式版
 │  └─ lead-zhihu/   知乎问答版
