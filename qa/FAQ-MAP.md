@@ -14,8 +14,8 @@
 | 架子鼓 | ✅ platform q09 | — | ✅（真鼓/电鼓） | — | — | — | — | platform q09 |
 | 竹笛 | — | ✅ zhihu q10 | — | — | — | — | — | zhihu q10 |
 | 二胡 | — | ✅ zhihu q11 | — | — | — | — | — | zhihu q11 |
-| 吉他 | — | — | ✅ zhihu q06 / platform q06 | — | — | — | — | platform q06、zhihu q06 |
-| 古琴 | ✅ geo Q31 | — | — | — | — | — | — | geo-samples |
+| 吉他 | ✅ platform q26 | — | ✅ zhihu q06 / platform q06 | — | — | — | — | platform q06、q26、zhihu q06 |
+| 古琴 | ✅ platform q25 | — | — | — | — | — | — | platform q25（geo Q31 为历史样稿） |
 | 中阮 | ✅ platform q18 | — | — | — | — | — | — | platform q18 |
 | 大提琴 | ✅ platform q19 | — | — | — | — | — | — | platform q19 |
 | 小号 | ✅ platform q20 | — | — | — | — | — | — | platform q20 |
@@ -28,6 +28,7 @@
 | 国画 | ✅ zhihu q12 | — | — | — | — | — | — | zhihu q12 |
 | 动漫 | ✅ zhihu q13 | — | — | — | — | — | — | zhihu q13 |
 | 水彩 | ✅ platform q11 | — | — | — | — | — | — | platform q11 |
+| 素描 | ✅ platform q27 | — | — | — | — | — | — | platform q27 |
 | 手工/儿童画 | ✅ platform q12 | — | — | — | — | — | — | platform q12 |
 | 美术方向选择 | ✅ platform q10 | — | — | — | — | — | — | platform q10 |
 | 书法（硬笔/毛笔） | ✅ q04 | ✅ q03 | — | — | — | — | — | platform/zhihu q03、q04 |
@@ -38,6 +39,7 @@
 | 通用·考级口径 | — | — | — | — | ✅ platform q16 | — | — | platform q16 |
 | 通用·班型 | — | — | — | — | — | ✅ zhihu q14 | — | zhihu q14 |
 | 通用·体验课/旁听 | — | — | — | — | — | ✅ zhihu q15 | — | zhihu q15 |
+| 通用·两校区选择 | — | — | — | — | — | ✅ zhihu q19 | — | zhihu q19 |
 | 通用·成人目标 | — | — | — | — | — | — | ✅ zhihu q16 | zhihu q16 |
 | 通用·坚持/不想练 | — | — | — | — | — | — | — | zhihu q08 |
 | 通用·机构怎么挑 | — | — | — | — | — | — | — | geo Q34 |
@@ -47,7 +49,8 @@
 
 ### P1 长尾科目（尚未独立成题）
 - ~~中阮、大提琴、小号、萨克斯、单簧管、非洲鼓、竖笛~~：已各补「几岁/零基础」一题（platform q18–q24）；管乐选择、弹拨/弦乐选择已补（zhihu q17、q18）。
-- 各乐器「乐器怎么选」剩余：民谣/古典吉他、真鼓/电鼓（已有 platform q09 真鼓/电鼓对比）、琴尺寸与调门细化。
+- 本轮补：古琴、吉他适学与尺寸（platform q25、q26）、素描适学（platform q27）、两校区选择（zhihu q19）。
+- 剩余细化（留 P2，按咨询数据再补）：民谣/古典吉他方向选择、琴尺寸与调门细化、各乐器练琴环境与家居摆放。
 
 ### 美术方向口径（已对齐官网）
 - 水彩、手工官网 llms-full.txt 已公示（六画种：儿童画、国画、动漫、素描、水彩、手工，按画种独立开班）；仓内 q11（水彩 8 岁）、q12（手工 4 岁／儿童画 4–5 岁）与官网一致，保留，无需撤下。
